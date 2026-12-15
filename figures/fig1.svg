@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="10 53 1220 722" font-family="Arial, Helvetica, sans-serif" width="1220" height="722">
+
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2E5C8A"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#C25E11"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#3F7D2E"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#404040"/>
+    </marker>
+    </defs>
+
+  <rect x="14" y="58" width="1212" height="210" rx="10" fill="#EEF4FB" stroke="#5B9BD5" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="32" y="80" font-size="15" font-weight="bold" fill="#1F4E79">Stage I  ·  Global sensitivity analysis of geometric parameters</text>
+
+  <g id="panel-a">
+    <rect x="36" y="96" width="232" height="158" rx="10" fill="#DEEAF6" stroke="#2E5C8A" stroke-width="2"/>
+    <rect x="36" y="96" width="232" height="28" rx="10" fill="#5B9BD5"/>
+    <text x="156" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Geometric input variables</text>
+    <g transform="translate(94, 138)">
+      <rect x="0" y="0" width="115" height="92" fill="none" stroke="#666" stroke-width="1.5" rx="4"/>
+      <rect x="36" y="6" width="43" height="20" fill="#E0AAAA" stroke="#7A3030" stroke-width="1"/>
+      <rect x="20" y="42" width="75" height="9" fill="#B8D8E8" stroke="#2E5C8A" stroke-width="1"/>
+      <rect x="32" y="70" width="51" height="14" fill="#A8B8A0" stroke="#3F7D2E" stroke-width="1"/>
+      <line x1="58" y1="26" x2="58" y2="70" stroke="#444" stroke-width="0.7" stroke-dasharray="2,2"/>
+      <text x="95" y="19" font-size="11" fill="#853530" text-anchor="middle" font-weight="normal">r<tspan font-size="8.25" dy="2.53">hv</tspan><tspan dy="-2.53">​</tspan></text><text x="131" y="51" font-size="11" fill="#295b88" text-anchor="middle" font-weight="normal">l<tspan font-size="8.25" dy="2.53">m</tspan><tspan dy="-2.53">​</tspan>, h<tspan font-size="8.25" dy="2.53">m</tspan><tspan dy="-2.53">​</tspan></text><text x="67" y="47" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">d</text></g>
+    <text x="152" y="247" font-size="12" fill="#283544" text-anchor="middle" font-weight="normal">7-D  {d, r<tspan font-size="9.0" dy="2.76">hv</tspan><tspan dy="-2.76">​</tspan>, r<tspan font-size="9.0" dy="2.76">g</tspan><tspan dy="-2.76">​</tspan>, l<tspan font-size="9.0" dy="2.76">m</tspan><tspan dy="-2.76">​</tspan>, h<tspan font-size="9.0" dy="2.76">m</tspan><tspan dy="-2.76">​</tspan>, l<tspan font-size="9.0" dy="2.76">s</tspan><tspan dy="-2.76">​</tspan>, θ<tspan font-size="9.0" dy="2.76">s</tspan><tspan dy="-2.76">​</tspan>}</text></g>
+  <line x1="270" y1="175" x2="306" y2="175" stroke="#2E5C8A" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+  <g id="panel-b">
+    <rect x="308" y="96" width="232" height="158" rx="10" fill="#DEEAF6" stroke="#2E5C8A" stroke-width="2"/>
+    <rect x="308" y="96" width="232" height="28" rx="10" fill="#5B9BD5"/>
+    <text x="428" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Morris screening</text>
+    <line x1="332" y1="133" x2="332" y2="221" stroke="#4a5667" stroke-width="1"/><line x1="332" y1="221" x2="511" y2="221" stroke="#4a5667" stroke-width="1"/><text x="320" y="183" font-size="12" fill="#283544" text-anchor="middle" font-weight="normal">σ</text><text x="521" y="217" font-size="12" fill="#283544" text-anchor="middle" font-weight="normal">μ*</text><circle cx="475" cy="153" r="3" fill="#b52121"/><text x="482" y="156" font-size="11" fill="#283544" text-anchor="start" font-weight="normal">d</text><circle cx="445" cy="167" r="3" fill="#b52121"/><text x="452" y="170" font-size="11" fill="#283544" text-anchor="start" font-weight="normal">r<tspan font-size="8.25" dy="2.53">hv</tspan><tspan dy="-2.53">​</tspan></text><circle cx="406" cy="187" r="3" fill="#dc8000"/><text x="413" y="190" font-size="11" fill="#283544" text-anchor="start" font-weight="normal">h<tspan font-size="8.25" dy="2.53">m</tspan><tspan dy="-2.53">​</tspan></text><circle cx="383" cy="193" r="3" fill="#dc8000"/><text x="366" y="196" font-size="11" fill="#283544" text-anchor="start" font-weight="normal">l<tspan font-size="8.25" dy="2.53">m</tspan><tspan dy="-2.53">​</tspan></text><circle cx="357" cy="204" r="2" fill="#888"/><text x="364" y="207" font-size="11" fill="#283544" text-anchor="start" font-weight="normal"></text><circle cx="350" cy="208" r="2" fill="#888"/><text x="357" y="211" font-size="11" fill="#283544" text-anchor="start" font-weight="normal"></text><circle cx="342" cy="212" r="2" fill="#888"/><text x="349" y="215" font-size="11" fill="#283544" text-anchor="start" font-weight="normal"></text><text x="424" y="247" font-size="12" fill="#283544" text-anchor="middle" font-weight="normal">Retain 4-D  {r<tspan font-size="9.0" dy="2.76">hv</tspan><tspan dy="-2.76">​</tspan>, h<tspan font-size="9.0" dy="2.76">m</tspan><tspan dy="-2.76">​</tspan>, l<tspan font-size="9.0" dy="2.76">m</tspan><tspan dy="-2.76">​</tspan>, d}</text></g>
+  <line x1="542" y1="175" x2="578" y2="175" stroke="#2E5C8A" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+  <g id="panel-c">
+    <rect x="580" y="96" width="232" height="158" rx="10" fill="#DEEAF6" stroke="#2E5C8A" stroke-width="2"/>
+    <rect x="580" y="96" width="232" height="28" rx="10" fill="#5B9BD5"/>
+    <text x="700" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="white">LHS based Kriging surrogate</text>
+    <g transform="translate(596,145) scale(1,.80)">
+      <g stroke="#666" stroke-width="0.7" fill="none">
+        <path d="M0,80 L60,60 L130,46 L200,38"/>
+        <path d="M0,72 L60,50 L130,34 L200,24"/>
+        <path d="M0,62 L60,38 L130,20 L200,8"/>
+        <path d="M0,80 L0,62"/>
+        <path d="M60,60 L60,38"/>
+        <path d="M130,46 L130,20"/>
+        <path d="M200,38 L200,8"/>
+      </g>
+      <g fill="#C00">
+        <circle cx="20" cy="74" r="2"/><circle cx="50" cy="56" r="2"/>
+        <circle cx="80" cy="48" r="2"/><circle cx="110" cy="30" r="2"/>
+        <circle cx="155" cy="32" r="2"/><circle cx="170" cy="16" r="2"/>
+        <circle cx="40" cy="64" r="2"/><circle cx="100" cy="36" r="2"/>
+      </g>
+    </g>
+    <text x="696" y="140" font-size="12.5" fill="#184775" text-anchor="middle" font-weight="bold">Separate surrogate geometry</text><text x="696" y="218" font-size="11.5" fill="#283544" text-anchor="middle" font-weight="normal">100 training samples</text><text x="696" y="232" font-size="10.5" fill="#283544" text-anchor="middle" font-weight="normal">Independent validation with 30 COMSOL cases</text><text x="696" y="246" font-size="10.5" fill="#283544" text-anchor="middle" font-weight="normal">R² = 0.99594, RMSE = 0.04625 kV/mm</text></g>
+  <line x1="814" y1="175" x2="850" y2="175" stroke="#2E5C8A" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+  <g id="panel-d">
+    <rect x="852" y="96" width="232" height="158" rx="10" fill="#DEEAF6" stroke="#2E5C8A" stroke-width="2"/>
+    <rect x="852" y="96" width="232" height="28" rx="10" fill="#5B9BD5"/>
+    <text x="972" y="116" text-anchor="middle" font-size="15" font-weight="bold" fill="white">Sobol sensitivity analysis</text>
+    <line x1="872" y1="137" x2="872" y2="222" stroke="#4a5667" stroke-width="1"/><line x1="872" y1="222" x2="1062" y2="222" stroke="#4a5667" stroke-width="1"/><rect x="882" y="160" width="14" height="62" fill="#5B9BD5"/><rect x="898" y="152" width="14" height="70" fill="#2E5C8A"/><text x="897" y="238" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">d</text><rect x="930" y="180" width="14" height="42" fill="#5B9BD5"/><rect x="946" y="170" width="14" height="52" fill="#2E5C8A"/><text x="945" y="238" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">r<tspan font-size="8.25" dy="2.53">hv</tspan><tspan dy="-2.53">​</tspan></text><rect x="978" y="216" width="14" height="6" fill="#5B9BD5"/><rect x="994" y="219" width="14" height="3" fill="#2E5C8A"/><text x="993" y="238" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">l<tspan font-size="8.25" dy="2.53">m</tspan><tspan dy="-2.53">​</tspan></text><rect x="1026" y="220.5" width="14" height="1.5" fill="#5B9BD5"/><rect x="1042" y="221" width="14" height="1" fill="#2E5C8A"/><text x="1041" y="238" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">h<tspan font-size="8.25" dy="2.53">m</tspan><tspan dy="-2.53">​</tspan></text><rect x="1009" y="137" width="6" height="6" fill="#5B9BD5"/><text x="1025" y="144" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">S<tspan font-size="8.25" dy="2.53">1</tspan><tspan dy="-2.53">​</tspan></text><rect x="1041" y="137" width="6" height="6" fill="#2E5C8A"/><text x="1057" y="144" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">S<tspan font-size="8.25" dy="2.53">T</tspan><tspan dy="-2.53">​</tspan></text></g>
+  <line x1="558" y1="270" x2="558" y2="298" stroke="#404040" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+
+  <rect x="14" y="298" width="1212" height="210" rx="10" fill="#FCEFE0" stroke="#ED7D31" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="32" y="320" font-size="15" font-weight="bold" fill="#9C4515">Stage II  ·  Multi-objective Pareto optimization of the gas mixture</text>
+
+  <g id="panel-e">
+    <rect x="36" y="336" width="232" height="158" rx="10" fill="#FBE5D6" stroke="#C25E11" stroke-width="2"/>
+    <rect x="36" y="336" width="232" height="28" rx="10" fill="#ED7D31"/>
+    <text x="156" y="356" text-anchor="middle" font-size="10.4" font-weight="bold" fill="white">Gas composition and pressure variables</text>
+    <g transform="translate(103,376) scale(.72)">
+      <polygon points="60,8 8,98 112,98" fill="none" stroke="#666" stroke-width="1.2"/>
+      <text x="60" y="4" text-anchor="middle" font-size="12" fill="#444">N₂</text>
+      <text x="2" y="108" font-size="12" fill="#444">He</text>
+      <text x="113" y="108" font-size="12" fill="#444">O₂</text>
+      <circle cx="38" cy="80" r="2" fill="#888"/>
+      <circle cx="68" cy="58" r="2" fill="#888"/>
+      <circle cx="55" cy="76" r="2" fill="#888"/>
+      <circle cx="30" cy="88" r="2" fill="#888"/>
+    </g>
+    <text x="210" y="393" font-size="13" fill="#b94c00" text-anchor="middle" font-weight="bold">Composition</text><text x="210" y="408" font-size="13" fill="#b94c00" text-anchor="middle" font-weight="bold">simplex</text><text x="152" y="470" font-size="12" fill="#283544" text-anchor="middle" font-weight="normal">α<tspan font-size="9.0" dy="2.76">N2</tspan><tspan dy="-2.76">​</tspan> + α<tspan font-size="9.0" dy="2.76">O2</tspan><tspan dy="-2.76">​</tspan> + α<tspan font-size="9.0" dy="2.76">He</tspan><tspan dy="-2.76">​</tspan> = 1</text><text x="152" y="486" font-size="12" fill="#283544" text-anchor="middle" font-weight="normal">0.4 ≤ p ≤ 0.8 MPa</text></g>
+  <line x1="270" y1="415" x2="306" y2="415" stroke="#C25E11" stroke-width="2" marker-end="url(#arrow-orange)"/>
+
+  <g id="panel-f">
+    <rect x="308" y="336" width="232" height="158" rx="10" fill="#FBE5D6" stroke="#C25E11" stroke-width="2"/>
+    <rect x="308" y="336" width="232" height="28" rx="10" fill="#ED7D31"/>
+    <text x="428" y="356" text-anchor="middle" font-size="12" font-weight="bold" fill="white">Gas property and scoring models</text>
+    <text x="324" y="387" font-size="13" fill="#283544" text-anchor="start" font-weight="normal">E<tspan font-size="9.75" dy="2.99">bd</tspan><tspan dy="-2.99">​</tspan> = E<tspan font-size="9.75" dy="2.99">bd,0</tspan><tspan dy="-2.99">​</tspan>(α)·(p/p<tspan font-size="9.75" dy="2.99">0</tspan><tspan dy="-2.99">​</tspan>)·(T<tspan font-size="9.75" dy="2.99">0</tspan><tspan dy="-2.99">​</tspan>/T)</text><text x="324" y="409" font-size="11.4" fill="#283544" text-anchor="start" font-weight="normal">PD and impulse margin proxies</text><text x="324" y="432" font-size="11.4" fill="#283544" text-anchor="start" font-weight="normal">Density-corrected breakdown field</text><text x="324" y="454" font-size="11.4" fill="#283544" text-anchor="start" font-weight="normal">Mason–Saxena thermal conductivity</text><text x="324" y="474" font-size="11.4" fill="#283544" text-anchor="start" font-weight="normal">Detection, environmental and cost</text><text x="324" y="488" font-size="11.4" fill="#283544" text-anchor="start" font-weight="normal">proxies</text></g>
+  <line x1="542" y1="415" x2="578" y2="415" stroke="#C25E11" stroke-width="2" marker-end="url(#arrow-orange)"/>
+
+  <g id="panel-g">
+    <rect x="580" y="336" width="232" height="158" rx="10" fill="#FBE5D6" stroke="#C25E11" stroke-width="2"/>
+    <rect x="580" y="336" width="232" height="28" rx="10" fill="#ED7D31"/>
+    <text x="700" y="356" text-anchor="middle" font-size="12" font-weight="bold" fill="white">NSGA-II multi-objective search</text>
+    <text x="596" y="388" font-size="13" fill="#283544" text-anchor="start" font-weight="bold">5 objectives</text><text x="596" y="409" font-size="13" fill="#283544" text-anchor="start" font-weight="normal">S<tspan font-size="9.75" dy="2.99">ins</tspan><tspan dy="-2.99">​</tspan>,  S<tspan font-size="9.75" dy="2.99">th</tspan><tspan dy="-2.99">​</tspan>,  S<tspan font-size="9.75" dy="2.99">det</tspan><tspan dy="-2.99">​</tspan>,  S<tspan font-size="9.75" dy="2.99">env</tspan><tspan dy="-2.99">​</tspan>,  S<tspan font-size="9.75" dy="2.99">cost</tspan><tspan dy="-2.99">​</tspan></text><text x="596" y="432" font-size="13" fill="#283544" text-anchor="start" font-weight="bold">Algorithm</text><text x="596" y="452" font-size="13" fill="#283544" text-anchor="start" font-weight="normal">N<tspan font-size="9.75" dy="2.99">pop</tspan><tspan dy="-2.99">​</tspan> = 100,  G<tspan font-size="9.75" dy="2.99">max</tspan><tspan dy="-2.99">​</tspan> = 200</text><text x="596" y="476" font-size="13" fill="#283544" text-anchor="start" font-weight="normal">SBX  η<tspan font-size="9.75" dy="2.99">c</tspan><tspan dy="-2.99">​</tspan> = 15,  PM  η<tspan font-size="9.75" dy="2.99">m</tspan><tspan dy="-2.99">​</tspan> = 20</text></g>
+  <line x1="814" y1="415" x2="850" y2="415" stroke="#C25E11" stroke-width="2" marker-end="url(#arrow-orange)"/>
+
+  <g id="panel-h">
+    <rect x="852" y="336" width="232" height="158" rx="10" fill="#FBE5D6" stroke="#C25E11" stroke-width="2"/>
+    <rect x="852" y="336" width="232" height="28" rx="10" fill="#ED7D31"/>
+    <text x="972" y="356" text-anchor="middle" font-size="12" font-weight="bold" fill="white">Nondominated candidate set</text>
+    <line x1="874" y1="386" x2="874" y2="476" stroke="#4a5667" stroke-width="1"/><line x1="874" y1="476" x2="1056" y2="476" stroke="#4a5667" stroke-width="1"/><text x="871" y="381" font-size="12" fill="#283544" text-anchor="middle" font-weight="normal">S<tspan font-size="9.0" dy="2.76">env</tspan><tspan dy="-2.76">​</tspan></text><text x="1066" y="471" font-size="12" fill="#283544" text-anchor="middle" font-weight="normal">S<tspan font-size="9.0" dy="2.76">ins</tspan><tspan dy="-2.76">​</tspan></text><text x="978" y="396" font-size="11.7" fill="#b84c04" text-anchor="middle" font-weight="bold">100 points, 67 in the subset</text><path d="M884 463 Q951 422 1044 407" fill="none" stroke="#d05702" stroke-width="1.5" stroke-dasharray="12 6"/><circle cx="890" cy="463" r="2.5" fill="#d76103"/><circle cx="903" cy="456" r="2.5" fill="#d76103"/><circle cx="914" cy="449" r="2.5" fill="#d76103"/><circle cx="928" cy="448" r="2.5" fill="#d76103"/><circle cx="926" cy="463" r="2.5" fill="#d76103"/><circle cx="936" cy="439" r="2.5" fill="#d76103"/><circle cx="946" cy="439" r="2.5" fill="#d76103"/><circle cx="949" cy="457" r="2.5" fill="#d76103"/><circle cx="961" cy="437" r="2.5" fill="#d76103"/><circle cx="972" cy="431" r="2.5" fill="#d76103"/><circle cx="976" cy="447" r="2.5" fill="#d76103"/><circle cx="984" cy="430" r="2.5" fill="#d76103"/><circle cx="996" cy="424" r="2.5" fill="#d76103"/><circle cx="1005" cy="418" r="2.5" fill="#d76103"/><circle cx="1006" cy="436" r="2.5" fill="#d76103"/><circle cx="1019" cy="415" r="2.5" fill="#d76103"/><circle cx="1033" cy="425" r="2.5" fill="#d76103"/><circle cx="1039" cy="412" r="2.5" fill="#d76103"/><circle cx="1050" cy="408" r="2.5" fill="#d76103"/></g>
+
+  <line x1="558" y1="510" x2="558" y2="538" stroke="#404040" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+
+  <rect x="14" y="538" width="1212" height="232" rx="10" fill="#EBF3E6" stroke="#70AD47" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="32" y="560" font-size="15" font-weight="bold" fill="#385723">Stage III  ·  Robustness assessment and combined weighting</text>
+
+  <g id="panel-i">
+    <rect x="36" y="578" width="280" height="170" rx="10" fill="#E2EFDA" stroke="#3F7D2E" stroke-width="2"/>
+    <rect x="36" y="578" width="280" height="28" rx="10" fill="#70AD47"/>
+    <text x="180" y="598" text-anchor="middle" font-size="11.7" font-weight="bold" fill="white">Conditional Monte Carlo assessment</text>
+    <line x1="54" y1="618" x2="54" y2="718" stroke="#4a5667" stroke-width="1"/><line x1="54" y1="718" x2="294" y2="718" stroke="#4a5667" stroke-width="1"/><line x1="75" y1="607" x2="75" y2="718" stroke="#c22" stroke-width="1.4" stroke-dasharray="8 5"/><line x1="92" y1="607" x2="92" y2="718" stroke="#c22" stroke-width="1.4" stroke-dasharray="8 5"/><path d="M54 718 Q160 717 194 650 Q236 628 294 628" stroke="#1d669a" stroke-width="1.8" fill="none"/><path d="M54 718 Q153 716 294 637" stroke="#67a1cf" stroke-width="1.8" fill="none"/><text x="171" y="623" font-size="12" fill="#ac2727" text-anchor="middle" font-weight="bold">M<tspan font-size="9.0" dy="2.76">E</tspan><tspan dy="-2.76">​</tspan> thresholds  1.2 and 1.5</text><text x="240" y="698" font-size="10" fill="#283544" text-anchor="middle" font-weight="normal">2,000 samples per design</text><text x="234" y="711" font-size="10" fill="#283544" text-anchor="middle" font-weight="normal">100 × 2,000 = 200,000</text><text x="57" y="736" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">CDF</text><text x="193" y="736" font-size="11" fill="#283544" text-anchor="middle" font-weight="normal">Electric field screening margin M<tspan font-size="8.25" dy="2.53">E</tspan><tspan dy="-2.53">​</tspan></text></g>
+
+  <line x1="318" y1="660" x2="354" y2="660" stroke="#3F7D2E" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <g id="panel-j">
+    <rect x="356" y="578" width="280" height="170" rx="10" fill="#E2EFDA" stroke="#3F7D2E" stroke-width="2"/>
+    <rect x="356" y="578" width="280" height="28" rx="10" fill="#70AD47"/>
+    <text x="500" y="598" text-anchor="middle" font-size="12" font-weight="bold" fill="white">AHP – Entropy combined weighting</text>
+    <text x="496" y="624" font-size="13" fill="#1d3346" text-anchor="middle" font-weight="bold">AHP CR = 0.0117</text><text x="496" y="645" font-size="13" fill="#1d3346" text-anchor="middle" font-weight="normal">w<tspan font-size="9.75" dy="2.99">C</tspan><tspan dy="-2.99">​</tspan> ∝ w<tspan font-size="9.75" dy="2.99">S</tspan><tspan dy="-2.99">​</tspan> · w<tspan font-size="9.75" dy="2.99">O</tspan><tspan dy="-2.99">​</tspan></text><text x="496" y="666" font-size="13" fill="#1d3346" text-anchor="middle" font-weight="bold">Combined weights</text><text x="496" y="687" font-size="13" fill="#1d3346" text-anchor="middle" font-weight="normal">0.2375   0.3805   0.1002</text><text x="496" y="708" font-size="13" fill="#1d3346" text-anchor="middle" font-weight="normal">0.2296   0.0522</text><text x="496" y="729" font-size="13" fill="#315f26" text-anchor="middle" font-weight="bold">Post-Pareto ranking only</text></g>
+
+  <line x1="638" y1="660" x2="674" y2="660" stroke="#3F7D2E" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <g id="panel-k">
+    <rect x="676" y="578" width="408" height="170" rx="10" fill="#FFF2CC" stroke="#BF8F00" stroke-width="2.5"/>
+    <rect x="676" y="578" width="408" height="28" rx="10" fill="#FFC000"/>
+    <text x="884" y="598" text-anchor="middle" font-size="15" font-weight="bold" fill="#5A4500">Scenario dependent candidate set</text>
+    <text x="798" y="624" font-size="13" fill="#503902" text-anchor="end" font-weight="bold">Subset leader</text><text x="809" y="624" font-size="13.5" fill="#283544" text-anchor="start" font-weight="normal">P01</text><text x="798" y="645" font-size="13" fill="#503902" text-anchor="end" font-weight="bold">Gas</text><text x="809" y="645" font-size="13.5" fill="#283544" text-anchor="start" font-weight="normal">N<tspan font-size="10.12" dy="3.1">2</tspan><tspan dy="-3.1">​</tspan> = 64.6%    O<tspan font-size="10.12" dy="3.1">2</tspan><tspan dy="-3.1">​</tspan> = 20.7%    He = 14.7%</text><text x="798" y="666" font-size="13" fill="#503902" text-anchor="end" font-weight="bold">Pressure</text><text x="809" y="666" font-size="13.5" fill="#283544" text-anchor="start" font-weight="normal">0.793 MPa absolute</text><text x="798" y="687" font-size="13" fill="#503902" text-anchor="end" font-weight="bold">Geometry</text><text x="809" y="687" font-size="13.5" fill="#283544" text-anchor="start" font-weight="normal">r<tspan font-size="10.12" dy="3.1">hv</tspan><tspan dy="-3.1">​</tspan> = 84.6 mm,  d = 155.3 mm</text><text x="798" y="705" font-size="13" fill="#503902" text-anchor="end" font-weight="bold"></text><text x="809" y="705" font-size="13.5" fill="#283544" text-anchor="start" font-weight="normal">h<tspan font-size="10.12" dy="3.1">m</tspan><tspan dy="-3.1">​</tspan> = 0.513,  l<tspan font-size="10.12" dy="3.1">m</tspan><tspan dy="-3.1">​</tspan> = 31.9 mm</text><text x="798" y="723" font-size="13" fill="#503902" text-anchor="end" font-weight="bold">Combined score</text><text x="809" y="723" font-size="13.5" fill="#283544" text-anchor="start" font-weight="normal">J = 0.5429</text><text x="880" y="741" font-size="12.5" fill="#815000" text-anchor="middle" font-weight="bold">F27 leads the full front. F61 leads after rounding.</text></g>
+
+  <g transform="translate(1112, 580)">
+    <text x="0" y="0" font-size="11" font-weight="bold" fill="#333">Legend</text>
+    <rect x="0" y="10" width="14" height="14" fill="#DEEAF6" stroke="#2E5C8A"/>
+    <text x="20" y="22" font-size="10" fill="#333">Sensitivity</text>
+    <rect x="0" y="32" width="14" height="14" fill="#FBE5D6" stroke="#C25E11"/>
+    <text x="20" y="44" font-size="10" fill="#333">Optimization</text>
+    <rect x="0" y="54" width="14" height="14" fill="#E2EFDA" stroke="#3F7D2E"/>
+    <text x="20" y="66" font-size="10" fill="#333">Robustness</text>
+    <rect x="0" y="76" width="14" height="14" fill="#FFF2CC" stroke="#BF8F00"/>
+    <text x="20" y="88" font-size="10" fill="#333">Final output</text>
+  </g>
+
+  <!-- panel letter badges -->
+  <g id="badges"><circle cx="46" cy="102" r="9" fill="#1F4E79" opacity="0.92"/><text x="46" y="106" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">a</text><circle cx="318" cy="102" r="9" fill="#1F4E79" opacity="0.92"/><text x="318" y="106" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">b</text><circle cx="590" cy="102" r="9" fill="#1F4E79" opacity="0.92"/><text x="590" y="106" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">c</text><circle cx="862" cy="102" r="9" fill="#1F4E79" opacity="0.92"/><text x="862" y="106" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">d</text><circle cx="46" cy="342" r="9" fill="#9C3906" opacity="0.92"/><text x="46" y="346" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">e</text><circle cx="318" cy="342" r="9" fill="#9C3906" opacity="0.92"/><text x="318" y="346" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">f</text><circle cx="590" cy="342" r="9" fill="#9C3906" opacity="0.92"/><text x="590" y="346" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">g</text><circle cx="862" cy="342" r="9" fill="#9C3906" opacity="0.92"/><text x="862" y="346" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">h</text><circle cx="46" cy="584" r="9" fill="#2E5C1E" opacity="0.92"/><text x="46" y="588" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">i</text><circle cx="366" cy="584" r="9" fill="#2E5C1E" opacity="0.92"/><text x="366" y="588" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">j</text><circle cx="686" cy="584" r="9" fill="#2E5C1E" opacity="0.92"/><text x="686" y="588" text-anchor="middle" font-size="10" font-weight="bold" fill="white" font-family="Arial,Helvetica,sans-serif">k</text></g>
+</svg>
